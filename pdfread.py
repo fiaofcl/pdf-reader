@@ -28,4 +28,4 @@ gemini_model = ChatGoogleGenerativeAI(
     google_api_key=os.getenv("GEMINI_KEY")
 )
 x=gemini_model.invoke("hi")
-print(x.content)
+print(x)
