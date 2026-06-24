@@ -39,7 +39,7 @@ Use:
 - Bullet points
 - Definitions
 - Key concepts
-- Exam notes
+- Exam notes(with proper explanation)
 
 DOCUMENT:
 
