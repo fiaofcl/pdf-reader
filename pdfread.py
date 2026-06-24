@@ -22,7 +22,7 @@ text = ""
 
 #it extracts the content from the  pdf
 for page in reader.pages: # reads a page one by one 
-    page_text = page.extract_text() # it stores the content in this variables 
+    page_text = page.extract_text() # it stores the content in this variable
     if page_text:# if it is not empty then :
         text += page_text + "\n" # concatenates the string 
 
