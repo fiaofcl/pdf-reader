@@ -2,14 +2,14 @@
 
 An AI-powered PDF reader built using **Python**, **Google Gemini**, and **LangChain** that can:
 
-- 📖 Read any PDF document
-- 📝 Generate detailed study notes
-- ❓ Answer questions based on the document
-- 💾 Save generated notes to a text file
+- Read any PDF document
+- Generate detailed study notes
+- Answer questions based on the document
+- Save generated notes to a text file
 
 ---
 
-## 🚀 Features
+## Features
 
 - Extracts text from PDF files
 - Generates structured study notes using Gemini
@@ -24,7 +24,7 @@ An AI-powered PDF reader built using **Python**, **Google Gemini**, and **LangCh
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Python
 - Google Gemini API
@@ -34,7 +34,7 @@ An AI-powered PDF reader built using **Python**, **Google Gemini**, and **LangCh
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 pdf-reader/
