@@ -141,7 +141,7 @@ to end the program.
 
 ---
 
-## 📚 Requirements
+## Requirements
 
 ```
 langchain
@@ -163,7 +163,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📸 Example Output
+## Example Output
 
 ### Generated Notes
 
@@ -192,7 +192,7 @@ Kinetic energy is the energy possessed by an object due to its motion...
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Support multiple PDF files
 - Web interface using Flask or Streamlit
@@ -204,10 +204,6 @@ Kinetic energy is the energy possessed by an object due to its motion...
 
 ---
 
-## 📄 License
+## License
 
 This project is intended for learning and educational purposes.
-
----
-
-⭐ If you found this project useful, consider giving it a star!
