@@ -1,4 +1,4 @@
-# 📄 PDF Reader with AI Study Notes & Q&A
+# PDF Reader with AI Study Notes & Q&A
 
 An AI-powered PDF reader built using **Python**, **Google Gemini**, and **LangChain** that can:
 
@@ -50,7 +50,7 @@ pdf-reader/
 
 ---
 
-## 📦 Installation
+## Installation
 
 Clone the repository
 
@@ -72,7 +72,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 
 Create a `.env` file in the project root.
 
@@ -84,7 +84,7 @@ You can generate a Gemini API key from Google AI Studio.
 
 ---
 
-## ▶️ Run the Project
+## Run the Project
 
 ```bash
 python pdfread.py
@@ -92,7 +92,7 @@ python pdfread.py
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 ### Step 1
 Loads the Gemini model using LangChain.
