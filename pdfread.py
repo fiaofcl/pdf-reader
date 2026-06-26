@@ -24,7 +24,7 @@ text = ""
 for page in reader.pages: # reads a page one by one 
     page_text = page.extract_text() # it stores the content in this variable
     if page_text:# if it is not empty then :
-        text += page_text + "\n" # concatenates the string 
+        text += page_text + "\n" # concatenates the string ;adds the recent text in the previous string
 
 if not text.strip(): # if there is nothing in the pdf file :
     print("No text found in PDF") # print that there is no text in the pdf file
